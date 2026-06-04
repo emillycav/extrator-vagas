@@ -1,7 +1,10 @@
+package com.Emilly;
 import java.io.IOException;
 
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
+
+
 
 public class Monitoria{
     public static void main(String[] args){
@@ -9,9 +12,8 @@ public class Monitoria{
         try{
             Document doc = Jsoup.connect(url).get();
             String texto= doc.body().text().toLowerCase();
-            boolean temEstagio= texto.contains("estágio") || texto.contains("estagio");
-            boolean temTec= texto.contains("tecnologia") || texto.contains("tech") || texto.contains("desenvolvedor") || texto.contains("ti") || texto.contains("software");
-            if (temEstagio && temTec){
+            boolean temTec= texto.contains("tecnologia") || texto.contains("tech") || texto.contains("desenvolvedor") || texto.contains("ti") || texto.contains("software") || texto.contains("estágio") || texto.contains("estagio");
+            if (temTec){
                 System.out.println("A empresa " + url + " tem vagas de estágio na área de tecnologia.");
                 System.out.println("Entre " + url );
             } else {

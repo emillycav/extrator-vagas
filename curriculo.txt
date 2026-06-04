@@ -1,0 +1,24 @@
+Emilly Cavalcante Silva
+
+Estudante do 3º período de Análise e Desenvolvimento de Sistemas. Experiência em infraestrutura de TI e suporte, com forte interesse em Segurança da Informação e BI. Possui habilidades em Full Stack, Banco de Dados e vivência corporativa prévia, com perfil colaborativo e comunicativo. 
+Habilidades Técnicas
+Linguagens e Frameworks: Python (Flask, Pandas), PHP, JavaScript, C, HTML, CSS.
+Banco de Dados e Análise: SQL, Power BI.
+Redes e Infraestrutura: Cabeamento estruturado, configuração de ativos de rede (roteadores, switches, hubs), modelo OSI e TCP/IP.
+Experiência Profissional
+Estágio - Analista de Sistemas | FAETEC - Fundação de Apoio à Escola Técnica
+03/2026 - Atual
+Gestão de Infraestrutura de TI: Responsável por garantir a alta disponibilidade dos ativos de rede, realizando manutenções em hardwares, organização de cabeamentos e configuração de equipamentos.
+Administração de Redes e Domínios: Gerenciamento de domínios, controle de acessos e suporte técnico focado em segurança e eficiência operacional.
+Jovem Aprendiz | Vivo
+11/2022 - 08/2024
+Apoio administrativo e operacional, com vivência prática em rotinas corporativas de grande porte e trabalho em equipe. 
+Monitora Acadêmica | FAETERJ-Rio
+11/2025
+Apoio aos alunos na resolução de problemas e fixação de conteúdo técnico, exigindo domínio didático e boa comunicação.
+Formação Acadêmica
+Tecnólogo em Análise e Desenvolvimento de Sistemas | FAETERJ-Rio
+Previsão de Conclusão: Junho/2027
+Cursos e Certificações
+Endpoint Security – CISCO (Conclusão: Agosto/2024)
+Pacote Office – Saber Virtual CIEE (Conclusão: Outubro/2024)
